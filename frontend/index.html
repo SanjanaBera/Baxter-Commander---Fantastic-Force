@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07101B" />
+  <title>BAXTER COMMAND | Secure Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Doto:wght,ROND@400,100&family=Doto:wght,ROND@800,100&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body class="login-mode">
+  <main class="login-screen" id="loginScreen">
+    <div class="space-backdrop" aria-hidden="true">
+      <div class="starfield starfield-far"></div>
+      <div class="starfield starfield-near"></div>
+      <div class="planet-haze"></div>
+      <div class="command-orbit orbit-a"></div>
+      <div class="command-orbit orbit-b"></div>
+    </div>
+    <div class="login-topline">
+      <span class="classification"><span class="classification-mark"></span> Secure network / Earth sector</span>
+      <span class="topline-code">BC&nbsp; — &nbsp;01</span>
+    </div>
+    <aside class="login-brand-panel">
+      <div class="brand-orbit orbit-one"></div>
+      <div class="brand-orbit orbit-two"></div>
+
+      <div class="brand-emblem">
+        <div class="emblem-ring"></div>
+        <div class="emblem-ring inner-ring"></div>
+        <div class="emblem-x">X</div>
+        <span class="emblem-dot dot-one"></span>
+        <span class="emblem-dot dot-two"></span>
+      </div>
+
+      <div class="brand-title">
+        <h2>BAXTER <span>COMMANDER</span></h2>
+        <p>FANTASTIC FORCE // GLOBAL OPERATIONS</p>
+      </div>
+
+      <div class="brand-status">
+        <span class="status-indicator"></span>
+        SYSTEM ONLINE — EARTH SECTOR
+      </div>
+    </aside>
+    <section class="login-card" aria-labelledby="loginTitle">
+      <div class="security-crest" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M24 4.5 39 10v11.2c0 10.1-6.1 17.6-15 22.3-8.9-4.7-15-12.2-15-22.3V10L24 4.5Z" stroke="currentColor"
+            stroke-width="1.5" />
+          <path d="M24 13v19M15.5 22.5h17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="24" cy="22.5" r="3.1" fill="currentColor" />
+        </svg>
+      </div>
+      <p class="login-eyebrow">Baxter Building // Operations</p>
+      <h1 id="loginTitle">BAXTER <span>COMMANDER</span></h1>
+      <p class="login-subtitle">SECURE ACCESS <span aria-hidden="true">|</span> AUTHORIZED PERSONNEL ONLY</p>
+
+      <form id="loginForm" class="login-form" novalidate>
+        <div class="login-field">
+          <label for="commanderEmail">Commander Email ID</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="m4.5 7 7.5 5.5L19.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <input id="commanderEmail" name="email" type="email" placeholder="commander@baxtercommand.com"
+              autocomplete="username" required />
+          </div>
+        </div>
+        <div class="login-field">
+          <label for="securityPassword">Security Password</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="10" width="15" height="10" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="12" cy="15" r="1.2" fill="currentColor" />
+            </svg>
+            <input id="securityPassword" name="password" type="password" placeholder="Enter your security password"
+              autocomplete="current-password" required />
+            <button class="password-toggle" id="passwordToggle" type="button" aria-label="Show password"
+              aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <path d="M2.8 12s3.2-6 9.2-6 9.2 6 9.2 6-3.2 6-9.2 6-9.2-6-9.2-6Z" stroke="currentColor"
+                  stroke-width="1.5" />
+                <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="login-options">
+          <label class="remember-option"><input id="rememberMe" type="checkbox" /><span class="custom-check"
+              aria-hidden="true"></span>Remember me</label>
+          <button type="button" class="forgot-link" id="forgotPassword">Forgot password?</button>
+        </div>
+        <p class="login-error" id="loginError" role="alert" aria-live="assertive" hidden></p>
+        <button class="access-button" id="accessButton" type="submit">
+          <span class="access-label">ACCESS COMMAND CENTER</span>
+          <span class="access-loader" aria-hidden="true"></span>
+          <svg class="access-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 12h14m-5.5-5.5 5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+      <p class="auth-switch">New to command? <button type="button" class="forgot-link" id="showRegistration">Create a
+          commander account</button></p>
+
+      <div class="login-bottom">
+        <div class="secure-status"><span class="secure-light"></span><span>SYSTEM SECURE</span></div>
+        <span class="access-notice">AUTHORIZED PERSONNEL ONLY</span>
+      </div>
+    </section>
+    <footer class="login-footer">
+      <span>BAXTER COMMAND © 2026</span>
+      <span class="footer-divider"></span>
+      <span>ALL SYSTEMS OPERATIONAL</span>
+    </footer>
+  </main>
+  <main class="login-screen" id="registrationScreen" hidden>
+    <div class="space-backdrop" aria-hidden="true">
+      <div class="starfield starfield-far"></div>
+      <div class="starfield starfield-near"></div>
+      <div class="planet-haze"></div>
+      <div class="command-orbit orbit-a"></div>
+      <div class="command-orbit orbit-b"></div>
+    </div>
+    <div class="login-topline">
+      <span class="classification"><span class="classification-mark"></span> Secure network / Earth sector</span>
+      <span class="topline-code">BC&nbsp; — &nbsp;01</span>
+    </div>
+    <section class="login-card registration-card" aria-labelledby="registrationTitle">
+      <div class="security-crest" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M24 4.5 39 10v11.2c0 10.1-6.1 17.6-15 22.3-8.9-4.7-15-12.2-15-22.3V10L24 4.5Z" stroke="currentColor"
+            stroke-width="1.5" />
+          <path d="M24 13v19M15.5 22.5h17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="24" cy="22.5" r="3.1" fill="currentColor" />
+        </svg>
+      </div>
+      <p class="login-eyebrow">Baxter Building // Operations</p>
+      <h1 id="registrationTitle">COMMANDER <span>REGISTRATION</span></h1>
+      <p class="login-subtitle">CREATE AUTHORIZED PERSONNEL CREDENTIALS</p>
+
+      <form id="registrationForm" class="login-form" novalidate>
+        <div class="login-field">
+          <label for="commanderFullName">Full Name</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M5 20c.5-3.5 3.1-5.5 7-5.5s6.5 2 7 5.5" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" />
+            </svg>
+            <input id="commanderFullName" name="fullName" type="text" placeholder="Enter your full name"
+              autocomplete="name" required />
+          </div>
+        </div>
+        <div class="login-field">
+          <label for="registrationEmail">Email ID</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="m4.5 7 7.5 5.5L19.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <input id="registrationEmail" name="email" type="email" placeholder="commander@baxtercommand.com"
+              autocomplete="email" required />
+          </div>
+        </div>
+        <div class="login-field">
+          <label for="registrationPassword">Password</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="10" width="15" height="10" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="12" cy="15" r="1.2" fill="currentColor" />
+            </svg>
+            <input id="registrationPassword" name="password" type="password" placeholder="At least 8 characters"
+              autocomplete="new-password" minlength="8" required />
+            <button class="password-toggle" id="registrationPasswordToggle" type="button" aria-label="Show password"
+              aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <path d="M2.8 12s3.2-6 9.2-6 9.2 6 9.2 6-3.2 6-9.2 6-9.2-6-9.2-6Z" stroke="currentColor"
+                  stroke-width="1.5" />
+                <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="login-field">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-frame">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="4.5" y="10" width="15" height="10" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="12" cy="15" r="1.2" fill="currentColor" />
+            </svg>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter your password"
+              autocomplete="new-password" minlength="8" required />
+            <button class="password-toggle" id="confirmPasswordToggle" type="button" aria-label="Show password"
+              aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <path d="M2.8 12s3.2-6 9.2-6 9.2 6 9.2 6-3.2 6-9.2 6-9.2-6-9.2-6Z" stroke="currentColor"
+                  stroke-width="1.5" />
+                <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <p class="login-error" id="registrationError" role="alert" aria-live="assertive" hidden></p>
+        <button class="access-button" id="registerButton" type="submit">
+          <span class="access-label">CREATE COMMANDER ACCOUNT</span>
+          <span class="access-loader" aria-hidden="true"></span>
+          <svg class="access-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 12h14m-5.5-5.5 5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+      <p class="auth-switch">Already have an account? <button type="button" class="forgot-link"
+          id="showLogin">Login</button></p>
+      <div class="login-bottom">
+        <div class="secure-status"><span class="secure-light"></span><span>SYSTEM SECURE</span></div>
+        <span class="access-notice">AUTHORIZED PERSONNEL ONLY</span>
+      </div>
+    </section>
+    <footer class="login-footer">
+      <span>BAXTER COMMAND © 2026</span>
+      <span class="footer-divider"></span>
+      <span>ALL SYSTEMS OPERATIONAL</span>
+    </footer>
+  </main>
+  <div class="page-glow" id="pageGlow"></div>
+  <main class="shell" id="dashboard" hidden>
+    <header class="topbar">
+      <button class="brand" id="brandButton" aria-label="Open Hub">
+        <span>CONTROL ROOM</span>
+        <small>Fantastic Force</small>
+      </button>
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-pill active" data-view="hub">Hub</button>
+        <button class="nav-pill" data-view="missions">Missions</button>
+        <button class="nav-pill" data-view="timeline">Timeline</button>
+        <button class="nav-pill nav-action" id="newMissionButton">New mission</button>
+        <button class="nav-pill emergency-nav-button" id="emergencyButton">
+          <span>⚠</span> EMERGENCY
+          <i id="emergencyIndicator"></i>
+        </button>
+        <button class="nav-pill" id="notificationButton">
+          🔔 Notifications
+          <span id="notificationCount" hidden></span>
+        </button>
+        <button class="nav-pill" id="calmButton" aria-pressed="false">Calm mode</button>
+        <button class="nav-pill" id="resetButton">Reset demo</button>
+      </nav>
+    </header>
+    <section id="app" aria-live="polite"></section>
+  </main>
+  <dialog id="appDialog">
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+
+</html>
